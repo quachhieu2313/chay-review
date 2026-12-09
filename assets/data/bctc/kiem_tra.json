@@ -1,7 +1,7 @@
 {
  "cap_nhat": "2026-12-09",
- "so_ma": 100,
- "khop": 92,
+ "so_ma": 93,
+ "khop": 87,
  "lech": [
   {
    "ma": "CMG",
@@ -206,19 +206,6 @@
    ]
   },
   {
-   "ma": "OCB",
-   "chi_tiet": [
-    {
-     "ct": "Tổng tài sản",
-     "nam": 2024,
-     "vietcap": 276486.8,
-     "kbs": 280712.4,
-     "goi_y": "kbs_khop_quy",
-     "tu_quy": 280712.4
-    }
-   ]
-  },
-  {
    "ma": "SBT",
    "chi_tiet": [
     {
@@ -345,17 +332,6 @@
      "nam": 2024,
      "vietcap": 5427.4,
      "kbs": 2093.2
-    }
-   ]
-  },
-  {
-   "ma": "VHM",
-   "chi_tiet": [
-    {
-     "ct": "Tổng tài sản",
-     "nam": 2025,
-     "vietcap": 794704.3,
-     "kbs": 787857.3
     }
    ]
   }
