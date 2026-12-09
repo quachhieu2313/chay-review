@@ -1,7 +1,7 @@
 {
  "cap_nhat": "2026-12-09",
- "so_ma": 93,
- "khop": 87,
+ "so_ma": 91,
+ "khop": 84,
  "lech": [
   {
    "ma": "CMG",
@@ -65,71 +65,6 @@
      "nam": 2024,
      "vietcap": 7933.9,
      "kbs": 8202.6
-    }
-   ]
-  },
-  {
-   "ma": "CTD",
-   "chi_tiet": [
-    {
-     "ct": "Tổng tài sản",
-     "nam": 2025,
-     "vietcap": 34442.2,
-     "kbs": 29701.5
-    },
-    {
-     "ct": "Tổng tài sản",
-     "nam": 2024,
-     "vietcap": 27076.9,
-     "kbs": 22868.8
-    },
-    {
-     "ct": "Vốn chủ sở hữu",
-     "nam": 2025,
-     "vietcap": 9385.3,
-     "kbs": 8965.2
-    },
-    {
-     "ct": "Vốn chủ sở hữu",
-     "nam": 2024,
-     "vietcap": 8688.8,
-     "kbs": 8591.3
-    },
-    {
-     "ct": "Lợi nhuận sau thuế",
-     "nam": 2025,
-     "vietcap": 781.4,
-     "kbs": 456.2
-    },
-    {
-     "ct": "Lợi nhuận sau thuế",
-     "nam": 2024,
-     "vietcap": 371.4,
-     "kbs": 309.6
-    },
-    {
-     "ct": "Dòng tiền kinh doanh",
-     "nam": 2025,
-     "vietcap": -830.9,
-     "kbs": -1153.6
-    },
-    {
-     "ct": "Dòng tiền kinh doanh",
-     "nam": 2024,
-     "vietcap": -857.0,
-     "kbs": 24.3
-    },
-    {
-     "ct": "Doanh thu thuần",
-     "nam": 2025,
-     "vietcap": 30699.0,
-     "kbs": 24884.5
-    },
-    {
-     "ct": "Doanh thu thuần",
-     "nam": 2024,
-     "vietcap": 22905.8,
-     "kbs": 21045.2
     }
    ]
   },
@@ -202,6 +137,19 @@
      "nam": 2024,
      "vietcap": 40420.3,
      "kbs": 39271.9
+    }
+   ]
+  },
+  {
+   "ma": "OCB",
+   "chi_tiet": [
+    {
+     "ct": "Tổng tài sản",
+     "nam": 2024,
+     "vietcap": 276486.8,
+     "kbs": 280712.4,
+     "goi_y": "kbs_khop_quy",
+     "tu_quy": 280712.4
     }
    ]
   },
@@ -332,6 +280,17 @@
      "nam": 2024,
      "vietcap": 5427.4,
      "kbs": 2093.2
+    }
+   ]
+  },
+  {
+   "ma": "VHM",
+   "chi_tiet": [
+    {
+     "ct": "Tổng tài sản",
+     "nam": 2025,
+     "vietcap": 794704.3,
+     "kbs": 787857.3
     }
    ]
   }
